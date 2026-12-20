@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+<label>Controle Financeiro - Usuário</label>
+<description>Acesso completo ao app Controle Financeiro.</description>
+<applicationVisibilities><application>Controle_Financeiro</application><visible>true</visible></applicationVisibilities>
+<classAccesses><apexClass>ControleFinanceiroController</apexClass><enabled>true</enabled></classAccesses>
+<classAccesses><apexClass>LancamentoTriggerHandler</apexClass><enabled>true</enabled></classAccesses>
+<classAccesses><apexClass>LancamentosVencidosBatch</apexClass><enabled>true</enabled></classAccesses>
+<fieldPermissions><editable>true</editable><field>ContaFinanceira__c.Tipo__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>ContaFinanceira__c.Instituicao__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>ContaFinanceira__c.SaldoInicial__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>ContaFinanceira__c.ReceitasPagas__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>ContaFinanceira__c.DespesasPagas__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>ContaFinanceira__c.SaldoAtual__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>ContaFinanceira__c.Ativa__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Categoria__c.Tipo__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Categoria__c.LimiteMensal__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Categoria__c.Cor__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Categoria__c.Ativa__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lancamento__c.Tipo__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lancamento__c.DataPagamento__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lancamento__c.Status__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lancamento__c.FormaPagamento__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lancamento__c.Recorrente__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Lancamento__c.Observacoes__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Orcamento__c.Categoria__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>MetaFinanceira__c.ValorAtual__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>MetaFinanceira__c.DataAlvo__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>MetaFinanceira__c.Status__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>MetaFinanceira__c.PercentualConcluido__c</field><readable>true</readable></fieldPermissions>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete>
+<allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords>
+<object>ContaFinanceira__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete>
+<allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords>
+<object>Categoria__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete>
+<allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords>
+<object>Lancamento__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete>
+<allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords>
+<object>Orcamento__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete>
+<allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords>
+<object>MetaFinanceira__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<tabSettings><tab>Dashboard_Financeiro</tab><visibility>Visible</visibility></tabSettings>
+<tabSettings><tab>ContaFinanceira__c</tab><visibility>Visible</visibility></tabSettings>
+<tabSettings><tab>Categoria__c</tab><visibility>Visible</visibility></tabSettings>
+<tabSettings><tab>Lancamento__c</tab><visibility>Visible</visibility></tabSettings>
+<tabSettings><tab>Orcamento__c</tab><visibility>Visible</visibility></tabSettings>
+<tabSettings><tab>MetaFinanceira__c</tab><visibility>Visible</visibility></tabSettings>
+</PermissionSet>

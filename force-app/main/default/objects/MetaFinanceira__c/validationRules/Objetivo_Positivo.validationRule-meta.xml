@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+<active>true</active><errorConditionFormula>ValorObjetivo__c &lt;= 0</errorConditionFormula><errorMessage>O valor objetivo da meta deve ser maior que zero.</errorMessage><fullName>Objetivo_Positivo</fullName></ValidationRule>

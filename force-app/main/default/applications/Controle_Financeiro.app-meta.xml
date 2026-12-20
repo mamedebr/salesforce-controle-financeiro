@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+<description>Controle financeiro pessoal: contas, lançamentos, orçamento e metas.</description>
+<formFactors>Large</formFactors><formFactors>Small</formFactors>
+<label>Controle Financeiro</label><navType>Standard</navType><tabs>Dashboard_Financeiro</tabs><tabs>ContaFinanceira__c</tabs><tabs>Categoria__c</tabs><tabs>Lancamento__c</tabs><tabs>Orcamento__c</tabs><tabs>MetaFinanceira__c</tabs><uiType>Lightning</uiType></CustomApplication>

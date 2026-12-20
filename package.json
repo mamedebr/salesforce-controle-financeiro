@@ -1,0 +1,15 @@
+{
+  "name": "salesforce-controle-financeiro",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Controle financeiro pessoal em Salesforce (Apex + LWC)",
+  "scripts": {
+    "deploy": "sf project deploy start --source-dir force-app",
+    "test": "sf apex run test --test-level RunLocalTests --result-format human --wait 30",
+    "seed": "sf apex run --file scripts/apex/seed.apex",
+    "open": "sf org open"
+  },
+  "devDependencies": {
+    "@salesforce/cli": "^2.0.0"
+  }
+}

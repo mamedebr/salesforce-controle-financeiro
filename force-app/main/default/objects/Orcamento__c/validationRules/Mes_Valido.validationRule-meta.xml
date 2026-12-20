@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+<active>true</active><errorConditionFormula>OR(Mes__c &lt; 1, Mes__c &gt; 12, ValorPlanejado__c &lt;= 0)</errorConditionFormula><errorMessage>Informe um mês entre 1 e 12 e um valor planejado maior que zero.</errorMessage><fullName>Mes_Valido</fullName></ValidationRule>

@@ -1,0 +1,82 @@
+<template>
+    <lightning-card title="Controle Financeiro" icon-name="standard:currency">
+        <div slot="actions" class="slds-grid slds-gutters_x-small">
+            <lightning-combobox label="Mês" value={mes} options={opcoesMes}
+                onchange={handleMes} variant="label-hidden"></lightning-combobox>
+            <lightning-combobox label="Ano" value={ano} options={opcoesAno}
+                onchange={handleAno} variant="label-hidden"></lightning-combobox>
+            <lightning-button-icon icon-name="utility:refresh" alternative-text="Atualizar"
+                onclick={handleRefresh}></lightning-button-icon>
+        </div>
+        <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+            <template if:true={erro}><p class="slds-text-color_error">{erro}</p></template>
+            <div class="slds-grid slds-wrap slds-gutters_small">
+                <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-3">
+                    <div class="kpi"><span>Saldo total</span><strong>{saldoTotal}</strong></div>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-3">
+                    <div class="kpi receita"><span>Receitas do mês</span><strong>{receitasMes}</strong></div>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-3">
+                    <div class="kpi despesa"><span>Despesas do mês</span><strong>{despesasMes}</strong></div>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-3">
+                    <div class="kpi"><span>Resultado do mês</span><strong>{resultadoMes}</strong></div>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-3">
+                    <div class="kpi"><span>A pagar / receber</span><strong>{totalPendente}</strong></div>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-3">
+                    <div class="kpi despesa"><span>Lançamentos atrasados</span><strong>{atrasados}</strong></div>
+                </div>
+            </div>
+
+            <template if:true={temCategorias}>
+                <h3 class="slds-text-heading_small slds-m-top_medium">Despesas por categoria</h3>
+                <template for:each={categorias} for:item="c">
+                    <div key={c.categoria} class="linha">
+                        <span>{c.categoria}</span>
+                        <div class="barra-fundo"><div class="barra" style={c.largura}></div></div>
+                        <strong>{c.totalFormatado}</strong>
+                    </div>
+                </template>
+            </template>
+
+            <template if:true={temOrcamentos}>
+                <h3 class="slds-text-heading_small slds-m-top_medium">Orçamento do mês</h3>
+                <template for:each={orcamentos} for:item="o">
+                    <div key={o.categoria} class="slds-m-vertical_x-small">
+                        <div class="linha"><span>{o.categoria}</span>
+                            <strong>{o.realizadoFormatado} de {o.planejadoFormatado} ({o.percentual}%)</strong></div>
+                        <lightning-progress-bar value={o.percentualBarra} size="medium"></lightning-progress-bar>
+                    </div>
+                </template>
+            </template>
+
+            <template if:true={temMetas}>
+                <h3 class="slds-text-heading_small slds-m-top_medium">Metas</h3>
+                <template for:each={metas} for:item="m">
+                    <div key={m.nome} class="slds-m-vertical_x-small">
+                        <div class="linha"><span>{m.nome}</span>
+                            <strong>{m.atualFormatado} de {m.objetivoFormatado} ({m.percentual}%)</strong></div>
+                        <lightning-progress-bar value={m.percentualBarra} size="medium"></lightning-progress-bar>
+                    </div>
+                </template>
+            </template>
+
+            <h3 class="slds-text-heading_small slds-m-top_medium">Últimos lançamentos</h3>
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                <thead><tr><th>Descrição</th><th>Categoria</th><th>Status</th><th>Vencimento</th><th>Valor</th></tr></thead>
+                <tbody>
+                    <template for:each={lancamentos} for:item="l">
+                        <tr key={l.id}>
+                            <td>{l.descricao}</td><td>{l.categoria}</td><td>{l.status}</td>
+                            <td><lightning-formatted-date-time value={l.dataVencimento}></lightning-formatted-date-time></td>
+                            <td>{l.valorFormatado}</td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+</template>

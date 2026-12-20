@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata"><fullName>PercentualConcluido__c</fullName><label>Percentual Concluído</label><formula>IF(ValorObjetivo__c = 0, 0, ValorAtual__c / ValorObjetivo__c)</formula><formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs><precision>5</precision><scale>2</scale><type>Percent</type></CustomField>

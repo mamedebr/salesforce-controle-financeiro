@@ -1,0 +1,17 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar XML e JSON do projeto
+        run: |
+          python3 - <<'PY'
+          import glob, json, xml.etree.ElementTree as ET
+          for f in glob.glob('force-app/**/*.xml', recursive=True):
+              ET.parse(f)
+          for f in ['sfdx-project.json', 'package.json', 'config/project-scratch-def.json']:
+              json.load(open(f))
+          print('Estrutura válida.')
+          PY

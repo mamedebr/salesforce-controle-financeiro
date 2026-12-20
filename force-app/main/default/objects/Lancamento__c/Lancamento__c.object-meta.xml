@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+<deploymentStatus>Deployed</deploymentStatus><enableActivities>true</enableActivities><enableBulkApi>true</enableBulkApi>
+<enableReports>true</enableReports><enableSearch>true</enableSearch><enableSharing>true</enableSharing>
+<label>Lançamento</label><nameField><displayFormat>LAN-{0000}</displayFormat><label>Número</label><type>AutoNumber</type></nameField><pluralLabel>Lançamentos</pluralLabel><sharingModel>ControlledByParent</sharingModel>
+</CustomObject>

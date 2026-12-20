@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+<active>true</active><errorConditionFormula>OR(AND(TEXT(Tipo__c) = "Receita", TEXT(Categoria__r.Tipo__c) = "Despesa"), AND(TEXT(Tipo__c) = "Despesa", TEXT(Categoria__r.Tipo__c) = "Receita"))</errorConditionFormula><errorMessage>A categoria não é compatível com o tipo do lançamento.</errorMessage><fullName>Categoria_Compativel</fullName></ValidationRule>

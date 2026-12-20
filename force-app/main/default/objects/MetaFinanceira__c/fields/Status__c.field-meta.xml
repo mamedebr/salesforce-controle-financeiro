@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata"><fullName>Status__c</fullName><label>Status</label><type>Picklist</type><valueSet><restricted>true</restricted><valueSetDefinition><sorted>false</sorted><value><fullName>Em andamento</fullName><default>true</default><label>Em andamento</label></value><value><fullName>Concluída</fullName><default>false</default><label>Concluída</label></value><value><fullName>Pausada</fullName><default>false</default><label>Pausada</label></value></valueSetDefinition></valueSet></CustomField>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata"><fullName>Categoria__c</fullName><label>Categoria</label><type>MasterDetail</type><referenceTo>Categoria__c</referenceTo><relationshipLabel>Lancamentos</relationshipLabel><relationshipName>Lancamentos</relationshipName><reparentableMasterDetail>false</reparentableMasterDetail><writeRequiresMasterRead>false</writeRequiresMasterRead></CustomField>

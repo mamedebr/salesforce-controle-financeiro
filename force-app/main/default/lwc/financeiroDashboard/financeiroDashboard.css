@@ -1,0 +1,10 @@
+.kpi { background: var(--slds-g-color-neutral-base-95, #f3f3f3); border-radius: .5rem;
+       padding: .75rem; margin-bottom: .5rem; display: flex; flex-direction: column; }
+.kpi span { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; opacity: .75; }
+.kpi strong { font-size: 1.25rem; }
+.kpi.receita strong { color: #2e844a; }
+.kpi.despesa strong { color: #ba0517; }
+.linha { display: flex; align-items: center; gap: .75rem; margin: .35rem 0; }
+.linha span { min-width: 9rem; }
+.barra-fundo { flex: 1; height: .65rem; background: #e5e5e5; border-radius: 1rem; overflow: hidden; }
+.barra { height: 100%; background: #0176d3; border-radius: 1rem; }

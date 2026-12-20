@@ -1,0 +1,9 @@
+-- Saldo por conta
+SELECT Name, Tipo__c, SaldoAtual__c FROM ContaFinanceira__c WHERE Ativa__c = true
+-- Despesas pagas por categoria no mês
+SELECT Categoria__r.Name, SUM(Valor__c) FROM Lancamento__c
+WHERE Tipo__c = 'Despesa' AND Status__c = 'Pago' AND DataPagamento__c = THIS_MONTH
+GROUP BY Categoria__r.Name ORDER BY SUM(Valor__c) DESC
+-- Lançamentos atrasados
+SELECT Descricao__c, Valor__c, DataVencimento__c FROM Lancamento__c
+WHERE Status__c = 'Atrasado' ORDER BY DataVencimento__c
